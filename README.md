@@ -1,8 +1,8 @@
 # Course-Reservation-and-Exam-registration-systems
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225240002
+# Name: Abinesh A
+# Date: 29-11-26
 
 
 # AIM:
